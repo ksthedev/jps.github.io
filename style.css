@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0a18, #1a0e2f);
+  color: #e0d6ff;
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(20, 10, 40, 0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #caa6ff;
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(145deg, #3c2b5c, #2c1e33);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-buttons button:hover {
+  transform: translateY(-2px) scale(1.05);
+}
+
+main {
+  padding: 40px;
+}
+
+.page {
+  display: none;
+  animation: fadeIn 0.4s ease;
+}
+
+.page.active {
+  display: block;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #caa6ff;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.card {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(60, 43, 92, 0.4);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  width: fit-content;
+}
+
+.download-btn {
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(145deg, #593c88, #3c2b5c);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px rgba(202,166,255,0.6);
+}
+
+.line2, .line3, .line4 {
+  margin-top: 100px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

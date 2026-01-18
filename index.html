@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JPS Plugin System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <i class="fa-solid fa-gears"></i>
+      JPS
+    </div>
+
+    <div class="nav-buttons">
+      <button onclick="showPage('home')">
+        <i class="fa-solid fa-house"></i>
+        Home
+      </button>
+
+      <button onclick="showPage('downloads')">
+        <i class="fa-solid fa-download"></i>
+        Downloads
+      </button>
+
+      <button onclick="showPage('downloadscli')">
+        <i class="fa-solid fa-download"></i>
+        CLI
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="page active">
+      <h1>JPS Plugin System</h1>
+      <p>
+        Um sistema de plugins modular, simples e poderoso,
+        feito usando Node.js.
+      </p>
+
+      <div class="card">
+        <p><i class="fa-solid fa-puzzle-piece"></i> Sistema de plugins</p>
+        <p><i class="fa-solid fa-shield-halved"></i> Validação de versão</p>
+        <p><i class="fa-solid fa-bolt"></i> Instalação rápida</p>
+      </div>
+    </section>
+
+    <section id="downloads" class="page">
+      <h1>Downloads</h1>
+      <p>Baixe a versão mais recente do JPS</p>
+
+      <button class="download-btn" onclick="downloadjps(1.25)">
+        <i class="fa-solid fa-download"></i>
+        Download v1.2.5 (v.1.2 remastered)
+      </button>
+
+     <button class="download-btn" onclick="downloadjps(1.2)">
+        <i class="fa-solid fa-download"></i>
+        Download v1.2
+      </button>
+
+     <button class="download-btn" onclick="downloadjps(1.1)">
+        <i class="fa-solid fa-download"></i>
+        Download v1.1
+      </button>
+
+     <button class="download-btn" onclick="downloadjps(1.0)">
+        <i class="fa-solid fa-download"></i>
+        Download v1.0
+      </button>
+
+
+    </section>
+
+    <section id="downloadscli" class="page">
+      <h1>Downloads CLI</h1>
+      <p>Baixe a versão mais recente da CLI</p>
+
+      <button class="download-btn" onclick="downloadcli(1.1, 1.25)">
+        <i class="fa-solid fa-download"></i>
+        Download v1.1 for JPS 1.2.5
+      </button>
+
+      <button class="download-btn" onclick="downloadcli(1.1, 1.2)"> 
+        <i class="fa-solid fa-download"></i>
+        Download v1.1 for JPS 1.2
+      </button>
+
+      <button class="download-btn" onclick="downloadcli(1.0, 1.25)">
+        <i class="fa-solid fa-download"></i>
+        Download v1.0 for JPS 1.2.5
+      </button>
+
+      <div class="line2">
+      <button class="download-btn" onclick="downloadcli(1.0, 1.2)">
+        <i class="fa-solid fa-download"></i>
+        Download v1.0 for JPS 1.2
+      </button>
+      </div>
+
+
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
